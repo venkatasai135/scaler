@@ -1,0 +1,14 @@
+name: email-triage-openenv
+version: 0.1.0
+description: "OpenEnv environment simulating realistic email triage and routing with three difficulty tasks."
+author: "Automated AI Environment Builder"
+license: MIT
+entrypoint: "openenv_email_triage.env.EmailTriageEnv"
+observation_space: "openenv_email_triage.models.Observation"
+action_space: "openenv_email_triage.models.Action"
+reward_space: "openenv_email_triage.models.Reward"
+tags:
+  - openenv
+  - email
+  - triage
+  - real-world
